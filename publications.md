@@ -62,7 +62,7 @@ with Fabrício M. Fialho, _Latin American Research Review_, 44(2):59-83, 2009. T
 
 - Book Review of [Democracy at Work: Pathways to Well-Being in Brazil](https://nataliabueno.github.io/files/democracy_at_work_pathways_to_wellbeing_in_brazil_by_brian_wampler_natasha_borges_sugiyama_and_michael_touchton_cambridge_cambridge_university_press_2020_370p_9999_cloth.pdf) (Brian Wampler, Natasha Borges Sugiyama, and Michael Touchton. Cambridge, MA: Cambridge University Press, 2020) 2020, _Perspectives on Politics_, 18(4), 1269-1270
 
-- [Graphical Presentation of Regression Discontinuity Results](http://www.guadalupetunon.com/uploads/1/8/9/0/18901061/tpm_v22_n2.pdf) (2015) with Guadalupe Tuñón, _The Political Methodologist_ 22(2):4--8, Spring 2015 [Replication Materials](https://github.com/nataliabueno/Graphical-Presentation-of-Regression-Discontinuity-Results)
+- [Graphical Presentation of Regression Discontinuity Results](https://polmeth.org/files/tpm-print/tpm_v22_n2.pdf) (2015) with Guadalupe Tuñón, _The Political Methodologist_ 22(2):4--8, Spring 2015 [Replication Materials](https://github.com/nataliabueno/Graphical-Presentation-of-Regression-Discontinuity-Results)
 
 ## Under review
 
